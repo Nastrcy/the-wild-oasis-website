@@ -1,4 +1,6 @@
 //import Image from "next/image";
+export const dynamic = "force-dynamic";
+
 import {getCabin} from "@/app/_lib/data-service";
 import {getCabins} from "@/app/_lib/data-service";
 import Reservation from "@/app/_components/Reservation";
